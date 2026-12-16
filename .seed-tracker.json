@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-16T15:16:22.906Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-16T15:16:30.743Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T15:16:22.906Z"
+  "lastSynced": "2026-12-16T15:16:30.743Z"
 }
