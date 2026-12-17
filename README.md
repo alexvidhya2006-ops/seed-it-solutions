@@ -14,6 +14,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-16 | [Q0.13 - Area of a Circle](./Problems/Level-1/General/Q0.13-area-of-a-circle) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.13-area-of-a-circle) |
@@ -26,7 +27,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.5 - Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
 | 2026-12-16 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
-| 2026-12-16 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
