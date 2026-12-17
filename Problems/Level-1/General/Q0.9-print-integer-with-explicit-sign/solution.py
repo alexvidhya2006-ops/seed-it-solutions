@@ -4,7 +4,7 @@ Category: General
 Difficulty: Easy
 Level: Level 1
 Platform: SEED-IT Platform (https://seedit.site)
-Date Solved: 2026-12-16
+Date Solved: 2026-12-17
 Language: python
 """
 
@@ -15,9 +15,8 @@ from typing import *
 import sys
 
 def main():
-    n=int(input().strip())
+    n = int(input())
     print(f"{n:+}")
-  
     pass
 
 if __name__ == '__main__':
