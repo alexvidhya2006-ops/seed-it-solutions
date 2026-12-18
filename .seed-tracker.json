@@ -1,18 +1,26 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:54:25.568Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
       "title": "Print Formatted Welcome Message",
-      "level": 1,
+      "slug": "basic-level-0-datatypes-1",
       "category": "Math",
       "difficulty": "Beginner",
-      "language": "python",
-      "languages": [
-        "python"
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
       ],
+      "isCourseProblem": false,
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
-      "lastSolvedAt": "2026-12-16T12:01:27.897Z"
+      "languages": [
+        "python",
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:54:25.568Z"
     },
     "Q0.2": {
       "questionId": "Q0.2",
@@ -275,6 +283,5 @@
       "lastSolvedAt": "2026-12-17T15:01:37.190Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-17T15:01:37.190Z"
+  "projects": []
 }
