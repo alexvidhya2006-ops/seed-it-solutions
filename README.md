@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-9-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-30-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-40%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-9-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-31-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 33 solutions
+- **PYTHON**: 34 solutions
 - **CODE**: 6 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-30 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
 | 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 | 2026-12-17 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
-| 2026-12-17 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (39 Problems)</b></summary>
+<summary><b>Level 1 (40 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · code
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -80,6 +80,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · python
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · python
 - [Q0.174 — Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) `Easy` · python
+- [Q0.227 — Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) `Easy` · python
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
