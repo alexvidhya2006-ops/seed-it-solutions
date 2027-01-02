@@ -573,8 +573,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2027-01-02T12:12:28.233Z"
+    },
+    "Q0.240": {
+      "questionId": "Q0.240",
+      "title": "Check Consecutive Elements in Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array",
+      "lastSolvedAt": "2027-01-02T12:12:31.136Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T12:12:28.233Z"
+  "lastSynced": "2027-01-02T12:12:31.136Z"
 }
