@@ -560,8 +560,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
       "lastSolvedAt": "2026-12-31T16:14:02.097Z"
+    },
+    "Q0.179": {
+      "questionId": "Q0.179",
+      "title": "Frequency of Each Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
+      "lastSolvedAt": "2027-01-02T12:12:28.233Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T16:14:02.097Z"
+  "lastSynced": "2027-01-02T12:12:28.233Z"
 }
